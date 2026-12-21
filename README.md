@@ -2,12 +2,6 @@
 
 ## Projet Écosystème Big Data 2
 
-**Établissement :** EMSI  
-**Niveau :** 5ème année  
-**Année universitaire :** 2026–2027
-
-
----
 
 ## 1. Présentation du projet
 
